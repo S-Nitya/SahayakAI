@@ -1,0 +1,19 @@
+# SahayakAI Project Dependencies
+
+# Core RAG Framework
+# For vector database storage and management (Layer 2)
+chromadb
+# For embedding models (all-MiniLM-L6-v2) and the CrossEncoder re-ranker (Layer 1 & 2)
+sentence-transformers
+
+# LLM Integration (For Layer 3 Generation)
+# Required if using the OpenAI API (gpt-3.5-turbo)
+openai
+
+# Data Processing and Utilities
+# Required for robust PDF text extraction (used in Layer 1 setup)
+pdfplumber
+# Required by SentenceTransformers and general numerical stability
+numpy
+# Required for Sentence-Based Chunking (punkt tokenizer)
+nltk
