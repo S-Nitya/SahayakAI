@@ -23,7 +23,7 @@ You should try out various strategies and experiments in each layer to optimize 
 
    This layer is where the retrieval process takes place, using your queries against the vector database.
 
-   * Goal: Design queries, embed them, search the ChromaDB vector database, implement a cache, and perform re-ranking.
+   * Goal: Design queries, embed them, search the ChromaDB vector database, implement a cache and perform re-ranking.
 
    * Key Variations to Try:
 
