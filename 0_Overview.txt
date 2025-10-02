@@ -1,0 +1,51 @@
+SahayakAI Project Overview: The Three Layers
+
+The project requires you to implement all three layers effectively, with the goal of building an effective search system.
+You should try out various strategies and experiments in each layer to optimize the final output.
+
+1. The Embedding Layer
+
+   This layer is focused on processing the PDF document so it can be used for search.
+
+   * Goal: Effectively process, clean, and chunk the PDF document for embeddings.
+
+   * Key Variations to Try:
+
+     * Chunking Strategy: The choice of chunking strategy will have a large impact on the quality of retrieved results, so you must try out various strategies and compare their performance.
+
+     * Embedding Model: You have a choice between two main options for embedding your chunks:
+
+       1. The OpenAI embedding model.
+
+       2. Any model from the SentenceTransformers library on HuggingFace.
+
+2. The Search Layer
+
+   This layer is where the retrieval process takes place, using your queries against the vector database.
+
+   * Goal: Design queries, embed them, search the ChromaDB vector database, implement a cache, and perform re-ranking.
+
+   * Key Variations to Try:
+
+     * Query Design: You need to design at least 3 queries against which you will test your system.
+       These queries should be based on skimming the policy document, and the answers must be findable within the document.
+
+     * Re-ranking Block: Implementing a re-ranking block is mandatory.
+       For this, you can choose from a range of cross-encoding models available on HuggingFace.
+
+     * Mandatory Component: Implementing a cache mechanism is required.
+
+3. The Generation Layer
+
+   The final layer is responsible for using the retrieved information to generate the final answer.
+
+   * Goal: Design an exhaustive prompt to instruct the Large Language Model (LLM) and generate the final answer.
+
+   * Key Variations to Try:
+
+     * Prompt Design: The final prompt you design is the major component.
+       Ensure it is exhaustive in its instructions and that the relevant information is correctly passed to it.
+
+     * Few-Shot Examples: You may choose to provide some few-shot examples in an attempt to improve the LLM's output.
+
+     * Model Selection: The document implies trying different strategies and models in this layer as well.
