@@ -48,4 +48,4 @@ You should try out various strategies and experiments in each layer to optimize 
 
      * Few-Shot Examples: You may choose to provide some few-shot examples in an attempt to improve the LLM's output.
 
-     * Model Selection: The document implies trying different strategies and models in this layer as well.
+     * Model Selection: The document implies trying different strategies and models in this layer as well
