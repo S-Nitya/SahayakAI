@@ -2,7 +2,11 @@
 
 Ask questions about group life insurance PDFs, open the passages behind each answer and compare two policies across coverage, eligibility, exclusions and benefits.
 
-**Release status** — Development branch. No verified public deployment. Use synthetic or approved documents during testing. This tool cannot determine entitlement or replace an insurer's decision.
+[**Try the SahayakAI 2.0 live demo**](https://sahayak-ai.ankit-sharma-5649.chatgpt.site/) · [Open two sample policies](https://sahayak-ai.ankit-sharma-5649.chatgpt.site/?view=documents&sample=1)
+
+The public demo runs in your browser. Ask a question, open the cited PDF page or compare two policies. PDFs and chats stay in this browser and are removed when you clear site data. The demo uses extractive search with optional MiniLM reranking.
+
+The FastAPI and ChromaDB instructions below describe the separate full-stack version. Use synthetic or approved documents during testing. This tool cannot determine entitlement or replace an insurer's decision.
 
 ## What runs where
 
@@ -138,4 +142,4 @@ CPU run with the MiniLM embedding model and MS MARCO cross-encoder through Sente
 
 The local production build and all seven backend tests passed. Chromium exercised two synthetic uploads, page 2 citation navigation, feedback, a follow-up, conversation reload, comparison and both deletions at mobile width. The dependent premium was $1.46 in the test PDF and both questions returned that passage. For comparison, eligibility and benefits had citations and absent coverage amounts and exclusions returned insufficient evidence.
 
-The browser run used preloaded CPU models and extractive mode. Live OpenAI generation, Docker Compose and hosted deployment still need verification. Enable PRELOAD=1 for a server that should be ready before accepting uploads.
+The browser run used preloaded CPU models and extractive mode. Live OpenAI generation, Docker Compose and hosting the Python backend still need verification. Enable PRELOAD=1 for a server that should be ready before accepting uploads.
