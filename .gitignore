@@ -4,3 +4,20 @@ OpenAI_API_Key.txt
 Mandatory Screenshots.docx 
 Mandatory Screenshots.pdf
 SahayakAI - Project Report.pdf
+.env*
+!.env.example
+*.pdf
+*.sqlite*
+*.db
+.venv/
+.data/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+chroma_db_store/
+processed_chunks.json
+search_context_for_generation.json
+.pytest_cache/
+.ruff_cache/

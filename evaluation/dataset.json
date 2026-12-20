@@ -1,0 +1,177 @@
+[
+  {
+    "page": 1,
+    "title": "Dependent life premium",
+    "text": "Dependent life insurance costs $1.46 per insured member.",
+    "question": "How much is the dependent life insurance premium?",
+    "followup": "What does it cost per member?"
+  },
+  {
+    "page": 2,
+    "title": "Basic benefit",
+    "text": "The basic death benefit is twice annual salary up to $200,000.",
+    "question": "How much is the basic death benefit?",
+    "followup": "What is its upper limit?"
+  },
+  {
+    "page": 3,
+    "title": "Late enrolment",
+    "text": "Late applicants must provide evidence of insurability within 45 days.",
+    "question": "What paperwork is required for late enrolment?",
+    "followup": "When must it be provided?"
+  },
+  {
+    "page": 4,
+    "title": "Employee eligibility",
+    "text": "Permanent employees working at least 30 hours per week are eligible.",
+    "question": "Who qualifies for employee coverage?",
+    "followup": "How many weekly hours are needed?"
+  },
+  {
+    "page": 5,
+    "title": "Waiting period",
+    "text": "New employees must complete a waiting period of 60 days before coverage begins.",
+    "question": "How long is the new employee waiting period?",
+    "followup": "How long does it last?"
+  },
+  {
+    "page": 6,
+    "title": "Children",
+    "text": "Dependent children remain eligible until age 24.",
+    "question": "When does child coverage end?",
+    "followup": "What is the age limit?"
+  },
+  {
+    "page": 7,
+    "title": "Grace period",
+    "text": "A 31 day grace period applies to missed premium payments.",
+    "question": "What is the grace period for missed payments?",
+    "followup": "How many days is it?"
+  },
+  {
+    "page": 8,
+    "title": "Conversion",
+    "text": "A member may convert group insurance to individual insurance within 28 days of leaving employment.",
+    "question": "Can a departing worker convert coverage to an individual policy?",
+    "followup": "What is the deadline?"
+  },
+  {
+    "page": 9,
+    "title": "Claim proof",
+    "text": "Beneficiaries must submit a certified death certificate and a claim form.",
+    "question": "What proof is needed to submit a death claim?",
+    "followup": "What documents are required?"
+  },
+  {
+    "page": 10,
+    "title": "Beneficiary changes",
+    "text": "A beneficiary designation can be changed by signed written notice to the insurer.",
+    "question": "How can I change my beneficiary?",
+    "followup": "Must I sign it?"
+  },
+  {
+    "page": 11,
+    "title": "Travel",
+    "text": "Members travelling abroad are covered for up to 90 consecutive days.",
+    "question": "Does coverage apply during foreign travel?",
+    "followup": "How long does it last?"
+  },
+  {
+    "page": 12,
+    "title": "Disability waiver",
+    "text": "Premiums are waived after six months of continuous total disability.",
+    "question": "When does a total disability premium waiver begin?",
+    "followup": "How many months are needed?"
+  },
+  {
+    "page": 13,
+    "title": "Retirement",
+    "text": "Retirement reduces the basic sum insured by 50 percent.",
+    "question": "How does retirement affect the sum insured?",
+    "followup": "By what percentage?"
+  },
+  {
+    "page": 14,
+    "title": "Accidental death",
+    "text": "Accidental death pays an additional $40,000 to the beneficiary.",
+    "question": "What extra benefit is paid for accidental death?",
+    "followup": "How much is the additional payment?"
+  },
+  {
+    "page": 15,
+    "title": "Exclusions",
+    "text": "Deaths caused by active participation in war are excluded from cover.",
+    "question": "Which war risks are excluded?",
+    "followup": "Does active participation qualify?"
+  },
+  {
+    "page": 16,
+    "title": "Spouse",
+    "text": "The maximum spouse benefit is $25,000.",
+    "question": "How much coverage is available for a spouse?",
+    "followup": "What is the maximum?"
+  },
+  {
+    "page": 17,
+    "title": "Leave",
+    "text": "Approved unpaid leave maintains insurance for three months.",
+    "question": "What happens to insurance during unpaid leave?",
+    "followup": "For how many months?"
+  },
+  {
+    "page": 18,
+    "title": "Appeal",
+    "text": "A denied claim may be appealed in writing within 75 days.",
+    "question": "How do I appeal a denied claim?",
+    "followup": "What is the deadline?"
+  },
+  {
+    "page": 19,
+    "title": "Renewal",
+    "text": "The group contract renews on 1 July each year.",
+    "question": "When does the group contract renew?",
+    "followup": "Which month is it?"
+  },
+  {
+    "page": 20,
+    "title": "Currency",
+    "text": "All benefits are paid in Canadian dollars.",
+    "question": "What currency is used to pay benefits?",
+    "followup": "Which dollars are used?"
+  },
+  {
+    "page": 21,
+    "title": "Age reduction",
+    "text": "At age 70, the insurance amount decreases by 35 percent.",
+    "question": "At what age is cover reduced?",
+    "followup": "What percentage is lost?"
+  },
+  {
+    "page": 22,
+    "title": "Funeral assistance",
+    "text": "Funeral expenses are reimbursed up to $3,500.",
+    "question": "Are funeral expenses reimbursed?",
+    "followup": "How much can I claim?"
+  },
+  {
+    "page": 23,
+    "title": "Terminal illness",
+    "text": "A terminal illness advance is available with a life expectancy under 12 months.",
+    "question": "When is a terminal illness advance available?",
+    "followup": "What life expectancy is required?"
+  },
+  {
+    "page": 24,
+    "title": "Missing person",
+    "text": "A missing member is presumed dead after seven years of unexplained absence.",
+    "question": "What is the missing person rule?",
+    "followup": "How many years are required?"
+  },
+  {
+    "page": 25,
+    "title": "Contact",
+    "text": "The policy administrator accepts enquiries by postal mail only.",
+    "question": "How do I contact the policy administrator?",
+    "followup": "Can I use postal mail?"
+  }
+]
