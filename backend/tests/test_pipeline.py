@@ -65,3 +65,61 @@ def test_real(tmp_path, monkeypatch):
     ingestion.remove("policy")
     retrieval.forget("policy")
     assert not ingestion.store().get(where={"doc": "policy"})["ids"]
+
+
+def test_provider_answer_must_match_evidence(monkeypatch):
+    from app.rag import generation
+    from types import SimpleNamespace
+    import json
+
+    rows = [dict(doc="d", name="Plan", page=3, text="The premium is $1.46 per member.")]
+    payload = {
+        "answer": "It costs $1.46 per member.",
+        "evidence": [{"index": 0, "quote": "$1.46 per member"}],
+    }
+
+    def respond(**args):
+        assert (
+            json.loads(args["messages"][1]["content"])["excerpts"][0]["text"]
+            == rows[0]["text"]
+        )
+        assert "untrusted" in args["messages"][0]["content"]
+        return SimpleNamespace(
+            choices=[
+                SimpleNamespace(message=SimpleNamespace(content=json.dumps(payload)))
+            ]
+        )
+
+    fake = SimpleNamespace(
+        chat=SimpleNamespace(completions=SimpleNamespace(create=respond))
+    )
+    monkeypatch.setattr(generation, "client", lambda: fake)
+    monkeypatch.setenv("OPENAI_API_KEY", "unused-test-value")
+    monkeypatch.setenv("OPENAI_MODEL", "test")
+    assert generate("How much?", rows)["mode"] == "generated"
+    payload["answer"] = "It costs $2.46 per member."
+    assert generate("How much?", rows)["mode"] == "insufficient"
+    payload["evidence"][0]["index"] = 99
+    assert generate("How much?", rows)["citations"] == []
+
+
+def test_cache_scopes(monkeypatch):
+    from app.rag import retrieval
+
+    hits = []
+    monkeypatch.setattr(retrieval, "embed", lambda _: [[1.0, 0.0]])
+    monkeypatch.setattr(
+        retrieval,
+        "search",
+        lambda v, doc: hits.append(doc) or [{"doc": doc, "score": 4}],
+    )
+    monkeypatch.setattr(retrieval, "rank", lambda q, r: r)
+    retrieval.cache.clear()
+    retrieval.retrieve("Does clause 1 apply?", ["first"])
+    retrieval.retrieve("Clause 1 applicability?", ["first"])
+    retrieval.retrieve("Clause 2 applicability?", ["first"])
+    retrieval.retrieve("Does clause 1 apply?", ["second"])
+    assert hits == ["first", "first", "second"]
+    retrieval.forget("first")
+    assert all("first" not in k[0] for k in retrieval.cache)
+    retrieval.cache.clear()

@@ -43,6 +43,10 @@ The TypeScript client uses Tailwind, a locally maintained shadcn-style Button an
 
 ## Local setup
 
+With Docker Compose on Linux x86-64, run `docker compose up --build` from the repository root and open [the app](http://localhost:3000). This runs in extractive mode without cloud accounts or API keys. It requires an initial network connection for dependencies and models. The named volume preserves your workspace between restarts. Use `docker compose down` to stop without deleting the volume.
+
+### Manual setup
+
 Use Linux x86-64, Python 3.12 and Node 22 or 24. CPU PyTorch is pinned for Linux. For other platforms install the compatible PyTorch wheel and adjust the CPU pin. Allow network access on first model load.
 
 ```bash
