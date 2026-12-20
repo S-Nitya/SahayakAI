@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: sahayak-policy-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: standard
+    healthCheckPath: /health
+    autoDeploy: false
+    disk:
+      name: policy-data
+      mountPath: /data
+      sizeGB: 5
+    envVars:
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: OPENAI_MODEL
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false

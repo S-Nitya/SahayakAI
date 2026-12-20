@@ -1,0 +1,10 @@
+# Release checklist
+
+1. Build from the repository root with `docker build -t sahayak-api backend`. The image downloads the two models at build time. Ensure the hosting plan has enough RAM and CPU for both. Keep one worker.
+2. For a self-hosted Linux deployment use `docker volume create policies` followed by `docker run --rm -p 127.0.0.1:8000:8000 -v policies:/data -e FRONTEND_ORIGIN=https://your-web-origin.example sahayak-api`. For existing mounts give UID 10001 write access. Put HTTPS in front of the API. Verify the volume survives container replacement.
+3. Alternatively review render.yaml before provisioning. This blueprint requests a paid instance and disk. Do not use ephemeral storage. Set the correct branch, mount /data, verify write permissions, provide the frontend origin and omit optional OpenAI entries for extractive mode. Check /health after model preload.
+4. Import frontend as the Vercel project root and set NEXT_PUBLIC_API_URL to the HTTPS API origin. Deploy and set FRONTEND_ORIGIN to the actual frontend origin. No models, keys or database files belong in Vercel.
+5. Test with synthetic data first. Upload two distinct policies. Ask an answerable question and an unrelated question. Check that the citation opens on the right page. Ask a follow-up, rate it, reload history and compare all four topics. Confirm a different browser cannot retrieve either PDF by ID. Restart the API, confirm persistence, delete both documents and confirm files, vectors and conversations are absent.
+6. Before accepting sensitive data, add account recovery, retention cleanup, backups with verified restore, isolated PDF processing and service-wide storage and spending limits. Set request size and timeout limits at the proxy and configure trusted forwarding IPs. Rate limits are currently in-process. Concurrent comparisons can make up to eight model requests each. Configure provider budgets separately.
+
+The archive still has earlier commits containing extracted policy material. Removing files on this branch does not rewrite history. Review distribution rights separately. No real policies should be used in screenshots or benchmarks.
