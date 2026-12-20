@@ -1,0 +1,32 @@
+{
+  "vector": {
+    "recall_at_3": 0.88,
+    "mrr_at_10": 0.8233,
+    "correct_citation": 0.82,
+    "verbatim_faithfulness": 1,
+    "answer_relevance": 0.6352,
+    "latency_ms": 63.4599,
+    "answered": 0.96,
+    "median_ms": 40.88
+  },
+  "rerank": {
+    "recall_at_3": 0.92,
+    "mrr_at_10": 0.874,
+    "correct_citation": 0.58,
+    "verbatim_faithfulness": 1,
+    "answer_relevance": 0.7041,
+    "latency_ms": 2091.6749,
+    "answered": 0.6,
+    "median_ms": 387.76
+  },
+  "rewrite": {
+    "recall_at_3": 1,
+    "mrr_at_10": 1.0,
+    "correct_citation": 0.94,
+    "verbatim_faithfulness": 1,
+    "answer_relevance": 0.7185,
+    "latency_ms": 3088.4698,
+    "answered": 0.94,
+    "median_ms": 2329.88
+  }
+}

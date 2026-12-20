@@ -110,4 +110,22 @@ python evaluation/evaluate.py
 
 This creates a temporary synthetic 25-page policy and tests 25 direct questions and 25 follow-ups against vector retrieval, reranking and reranking with rewriting. No OpenAI calls are made. Recall@3 and MRR@10 use the labelled page. Correct citation counts any cited gold page. Verbatim faithfulness measures exact excerpt containment among answered questions, not factual correctness. Relevance is the cosine similarity of the contextual question and returned passage. Latency excludes startup, indexing and metric calculation. Thresholds differ for cosine and reranker scores. Synthetic results cannot establish production accuracy.
 
-See [deployment checks](docs/deployment.md). Screenshots and live URLs should be added only after verification.
+See [deployment checks](docs/deployment.md).
+
+
+## Local benchmark results
+
+CPU run with the MiniLM embedding model and MS MARCO cross-encoder through Sentence Transformers, ChromaDB and extractive answers. The runner processed 50 synthetic questions per configuration in a shared development environment. These timings include CPU contention. OpenAI output quality was not measured.
+
+| Method | Recall@3 | MRR@10 | Gold page cited | Answered | Verbatim faithfulness | Answer relevance | Median ms | Mean ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Vector | 88% | 0.823 | 82% | 96% | 100% | 0.635 | 41 | 63 |
+| Vector + reranking | 92% | 0.874 | 58% | 60% | 100% | 0.704 | 388 | 2092 |
+| Vector + reranking + rewriting | 100% | 1.000 | 94% | 94% | 100% | 0.719 | 2330 | 3088 |
+
+
+[Raw results](evaluation/results/benchmark.json). Retrieval metrics use ranked passages before cutoff. The answer and citation columns include the cutoff. Extractive answers copy source passages, so exact containment is expected and cannot establish semantic faithfulness. Follow-ups share the gold page with the preceding question. Test cross-topic follow-ups, unanswerable questions and real variations of policy wording before generalising.
+
+## Screenshots
+
+![SahayakAI landing page in Chromium](docs/home.png)
