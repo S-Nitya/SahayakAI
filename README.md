@@ -1,5 +1,11 @@
 # SahayakAI: Policy Document Generative Search System
 
+[**Try the SahayakAI 2.0 live demo**](https://sahayak-ai.ankit-sharma-5649.chatgpt.site/) · [Open two sample policies](https://sahayak-ai.ankit-sharma-5649.chatgpt.site/?view=documents&sample=1)
+
+The public demo runs in your browser. Ask a question, open the cited PDF page or compare two policies. PDFs and chats stay in this browser and are removed when you clear site data. The demo uses extractive search with optional MiniLM reranking.
+
+## Original research project
+
 SahayakAI is a specialized Retrieval-Augmented Generation (RAG) system designed to accurately answer complex questions based **only** on a confidential policy document (Group Life Insurance Policy in this demonstration).
 
 This project was developed by systematically experimenting across the three core layers of the RAG pipeline Embedding, Search and Generation, to optimize for accuracy, context fidelity and retrieval efficiency.
