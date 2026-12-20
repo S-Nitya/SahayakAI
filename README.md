@@ -129,3 +129,13 @@ CPU run with the MiniLM embedding model and MS MARCO cross-encoder through Sente
 ## Screenshots
 
 ![SahayakAI landing page in Chromium](docs/home.png)
+
+[Document library](docs/library.png) · [Policy comparison](docs/compare.png)
+
+![Page two citation and contextual follow-up on synthetic group life cover](docs/chat.png)
+
+## Verification
+
+The local production build and all seven backend tests passed. Chromium exercised two synthetic uploads, page 2 citation navigation, feedback, a follow-up, conversation reload, comparison and both deletions at mobile width. The dependent premium was $1.46 in the test PDF and both questions returned that passage. For comparison, eligibility and benefits had citations and absent coverage amounts and exclusions returned insufficient evidence.
+
+The browser run used preloaded CPU models and extractive mode. Live OpenAI generation, Docker Compose and hosted deployment still need verification. Enable PRELOAD=1 for a server that should be ready before accepting uploads.
