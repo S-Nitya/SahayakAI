@@ -1,6 +1,6 @@
 # SahayakAI: Policy Document Generative Search System
 
-[**Try the SahayakAI 2.0 live demo**](https://sahayak-ai.ankit-sharma-5649.chatgpt.site/) · [Open two sample policies](https://sahayak-ai.ankit-sharma-5649.chatgpt.site/?view=documents&sample=1)
+[**Try the SahayakAI 2.0 live demo**](https://sahayak-ai.ankit-sharma-5649.chatgpt.site/) 
 
 The public demo runs in your browser. Ask a question, open the cited PDF page or compare two policies. PDFs and chats stay in this browser and are removed when you clear site data. The demo uses extractive search with optional MiniLM reranking.
 
